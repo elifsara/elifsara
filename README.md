@@ -1,74 +1,35 @@
-# *🌏Hello World! My Name is Elif Sara!*
+# Hi, I'm Elif Sara 👋
 
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1;">
-    <p><em>🌱 I’m currently learning Java</em></p>
-    <p><em>👩🏻‍💻 I'm a Computer Engineering student</em></p>
-    <!-- Diğer metinler buraya gelebilir -->
-  </div>
-  <div style="border-left: 1px solid #555; height: 200px; margin: 0 20px;"></div>
-  <div>
-    <img src="https://media.tenor.com/lNtmoshuUI8AAAAi/bahroo-hacker.gif" alt="Hacker GIF" width="250">
-  </div>
-</div>
+<img align="right" src="https://media.tenor.com/lNtmoshuUI8AAAAi/bahroo-hacker.gif" alt="Pixel art hacker typing on a laptop" width="180">
 
-## Interests
+I'm a final-year Computer Engineering student at Fırat University, Türkiye. I work mostly with Python, on computer vision and machine learning, and I build Android apps with Kotlin and Jetpack Compose.
 
-📫Deep Learning
+- 🚚 **Now:** leading a five-person team on [YardımRota](https://github.com/elifsara/yardimrota), a planner for post-disaster aid delivery
+- 🔬 **Research:** deep learning for metal surface defect detection, and distributed coordination of underwater vehicles
+- 💼 **Internship:** LC Waikiki, summer 2025, where I built a decision support system for stock optimization
+- 🌍 **Exchange:** Erasmus at Lublin University of Technology, Poland, spring 2025
 
-👀Artificial Intelligence
+## Projects
 
-💞️Data Science
+| Project | What it does | Built with |
+|---|---|---|
+| [YardımRota](https://github.com/elifsara/yardimrota) *(in progress, team)* | Plans which aid goes where and routes the vehicles, with an Android app for field staff and drivers | Python, FastAPI, OR-Tools, Kotlin |
+| [Weather App](https://github.com/elifsara/TurkcellAndroidKamp-WeatherApp) | City search, hourly and daily forecasts, and saved favorites. Made for the Turkcell Android camp | Kotlin, Jetpack Compose, Room, Retrofit |
+| [Sign Bridge](https://github.com/elifsara/Sign_Bridge) | Recognizes simple hand signs from camera images | Flutter, FastAPI, MediaPipe, OpenCV |
+| [Customer Churn](https://github.com/elifsara/Customer-churn-pyspark) | Predicts which customers will leave, using logistic regression | PySpark, Spark MLlib |
 
-🌐Full Stack Web Development
+## Publication
 
-📱Mobile App Development
+E. Güçlü, **E. S. Han**, E. Akın, B. Kara, "A Deep Learning-Based Patch Classification Approach for Metal Surface Defect Detection: A Multi-Model Comparison," *IEEE ACIT 2026*, pp. 1298–1301. [doi:10.1109/ACIT69831.2026.11700066](https://doi.org/10.1109/ACIT69831.2026.11700066)
 
-## My Projects
+## Tools
 
-I enjoy improving myself in the field of software development, and I share some of the small projects I have written here. Some of these projects include:
-
-- [Calculator](https://github.com/elifsara/Java101/blob/master/Calculator.java): A Calculator Project
-- [NumberSorting](https://github.com/elifsara/Java101/blob/master/NumberSorting.java): Number Sorting Porject
-- [UserLogin](https://github.com/elifsara/Java101/blob/master/userLogin.java): User Login Project
+**Languages:** Python, Kotlin, Java, C#, SQL<br>
+**AI and data:** TensorFlow, Keras, scikit-learn, OpenCV, Pandas, NumPy, PySpark<br>
+**Apps and backend:** Jetpack Compose, Flutter, FastAPI, Flask, Streamlit, SQL Server
 
 ## Contact
 
-If you want to get in touch with me, ask questions about my projects, or offer collaboration, please use the following contact information:
+📫 [elif.sara442@gmail.com](mailto:elif.sara442@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/elifsarahan/)
 
-💬Email: [elif.sara442@gmail.com](mailto:elif.sara442@gmail.com)
-
-💬LinkedIn: [LinkedIn](https://www.linkedin.com/in/elifsarahan/)
-
-## Thanks
-
-Thank you for visiting my GitHub profile. I am always open to new projects and collaborations. Keep following my progress!
-
-## 📊 GitHub Stats
-
-![elifsara's GitHub stats](https://github-readme-stats.vercel.app/api?username=elifsara&show_icons=true&theme=radical&cache_seconds=1800)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=elifsara&layout=compact&theme=radical)
-
-
-## 🌟 Visitor Count
-
-  <table>
-    <tr>
-      <!-- <th>Profile Views</th> -->
-      <th>Total Count</th>
-    </tr>
-    <tr>
-      <!-- <td>
-        <div align="center">
-          <a href="https://github.com/Thinkright20"><img src="https://github.com/Thinkright20.png" alt="@Thinkright20" width="52" /></a>
-          <br />
-          <a align="center" href="https://github.com/thinkright20"><b>Thinkright20</b></a>
-        </b>
-      </td> -->
-      <!-- Profile Views -->
-      <td>
-         <a href="https://github.com/elifsara"> <img src="https://komarev.com/ghpvc/?username=elifsara&style=for-the-badge&color=brightgreen"> </a>
-      </td>
-    </tr>
-  </table>
+![Profile views](https://komarev.com/ghpvc/?username=elifsara&style=flat&color=blue)
