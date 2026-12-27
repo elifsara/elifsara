@@ -1,8 +1,6 @@
-# Hi, I'm Elif Sara 👋
+<img src="assets/banner.svg" alt="Elif Sara Han, computer engineering student. A hand made of tracking points waves hello." width="100%">
 
-<img align="right" src="https://media.tenor.com/lNtmoshuUI8AAAAi/bahroo-hacker.gif" alt="Pixel art hacker typing on a laptop" width="180">
-
-I'm a final-year Computer Engineering student at Fırat University, Türkiye. I work mostly with Python, on computer vision and machine learning, and I build Android apps with Kotlin and Jetpack Compose.
+Hi, I'm a final-year Computer Engineering student at Fırat University, Türkiye. I work mostly with Python, on computer vision and machine learning, and I build Android apps with Kotlin and Jetpack Compose.
 
 - 🚚 **Now:** leading a five-person team on [YardımRota](https://github.com/elifsara/yardimrota), a planner for post-disaster aid delivery
 - 🔬 **Research:** deep learning for metal surface defect detection, and distributed coordination of underwater vehicles
@@ -23,6 +21,8 @@ I'm a final-year Computer Engineering student at Fırat University, Türkiye. I 
 E. Güçlü, **E. S. Han**, E. Akın, B. Kara, "A Deep Learning-Based Patch Classification Approach for Metal Surface Defect Detection: A Multi-Model Comparison," *IEEE ACIT 2026*, pp. 1298–1301. [doi:10.1109/ACIT69831.2026.11700066](https://doi.org/10.1109/ACIT69831.2026.11700066)
 
 ## Tools
+
+<img src="assets/tools.svg" alt="Icons of the main tools listed below" width="600">
 
 **Languages:** Python, Kotlin, Java, C#, SQL<br>
 **AI and data:** TensorFlow, Keras, scikit-learn, OpenCV, Pandas, NumPy, PySpark<br>
