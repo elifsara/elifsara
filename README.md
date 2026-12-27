@@ -13,7 +13,6 @@ Hi, I'm a final-year Computer Engineering student at Fırat University, Türkiye
 |---|---|---|
 | [YardımRota](https://github.com/elifsara/yardimrota) *(in progress, team)* | Plans which aid goes where and routes the vehicles, with an Android app for field staff and drivers | Python, FastAPI, OR-Tools, Kotlin |
 | [Weather App](https://github.com/elifsara/TurkcellAndroidKamp-WeatherApp) | City search, hourly and daily forecasts, and saved favorites. Made for the Turkcell Android camp | Kotlin, Jetpack Compose, Room, Retrofit |
-| [Sign Bridge](https://github.com/elifsara/Sign_Bridge) | Recognizes simple hand signs from camera images | Flutter, FastAPI, MediaPipe, OpenCV |
 | [Customer Churn](https://github.com/elifsara/Customer-churn-pyspark) | Predicts which customers will leave, using logistic regression | PySpark, Spark MLlib |
 
 ## Publication
